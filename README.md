@@ -1,6 +1,6 @@
 # Haystack MCP server
 
-Search live jobs from employers' own careers sites in plain English, from Claude, ChatGPT, Cursor, VS Code or any assistant that supports MCP. Ask which employers reply and how fast, and what their application forms ask, with answers drawn from more than 1.3 million job applications sent through Haystack.
+Search live jobs from employers' own careers sites in plain English, from Claude, ChatGPT, Cursor, VS Code or any assistant that supports MCP. Ask which employers reply and how fast, and what their application forms ask, with answers drawn from applications sent through Haystack.
 
 - **Server address:** `https://haystackapp.io/mcp`
 - **Transport:** Streamable HTTP
